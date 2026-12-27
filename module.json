@@ -1,8 +1,8 @@
 {
   "id": "gm-desk",
   "title": "The Game Master\u2019s Desk",
-  "description": "Private 2024 SRD search, pins, Foundry actor, scene and journal links, trackers and session planning.",
-  "version": "1.2.0",
+  "description": "Personal combat HP, GM encounter deployment, 2024 SRD search, pins, Foundry actor, scene and journal links, trackers and session planning.",
+  "version": "1.3.0",
   "authors": [
     {
       "name": "GM Desk"
@@ -17,5 +17,5 @@
     "desk.js"
   ],
   "manifest": "https://raw.githubusercontent.com/timberpruett/gm-desk/main/module.json",
-  "download": "https://raw.githubusercontent.com/timberpruett/gm-desk/main/gm-desk-1.2.0.zip"
+  "download": "https://raw.githubusercontent.com/timberpruett/gm-desk/main/gm-desk-1.3.0.zip"
 }
