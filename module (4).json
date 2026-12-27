@@ -1,0 +1,21 @@
+{
+  "id": "gm-desk",
+  "title": "The Game Master\u2019s Desk",
+  "description": "Private 2024 SRD search, pinned references, rulings and session notes.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "GM Desk"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "desk.js"
+  ],
+  "manifest": "https://raw.githubusercontent.com/timberpruett/gm-desk/main/module.json",
+  "download": "https://raw.githubusercontent.com/timberpruett/gm-desk/main/gm-desk-1.0.0.zip"
+}
