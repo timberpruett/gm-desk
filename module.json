@@ -1,8 +1,8 @@
 {
   "id": "gm-desk",
   "title": "The Game Master\u2019s Desk",
-  "description": "Personal combat HP, GM encounter deployment, 2024 SRD search, pins, Foundry actor, scene and journal links, trackers and session planning. Optional linked NPC directory for GM Desk and the Icespire Ledger. Branch treasury and property review. Harptos calendar and branch scheduling. GM session dashboard integration. Private dragon activity tracking and advisory drafts. Regional activity, quest reviews and rumor drafts. Branch reputation and corporate standing.",
-  "version": "1.10.0",
+  "description": "Personal combat HP, GM encounter deployment, 2024 SRD search, pins, Foundry actor, scene and journal links, trackers and session planning. Optional linked NPC directory for GM Desk and the Icespire Ledger. Branch treasury and property review. Harptos calendar and branch scheduling. GM session dashboard integration. Private dragon activity tracking and advisory drafts. Regional activity, quest reviews and rumor drafts. Branch reputation and corporate standing. Interactive regional map and travel.",
+  "version": "1.11.0",
   "authors": [
     {
       "name": "GM Desk"
@@ -17,5 +17,5 @@
     "desk.js"
   ],
   "manifest": "https://raw.githubusercontent.com/timberpruett/gm-desk/main/module.json",
-  "download": "https://raw.githubusercontent.com/timberpruett/gm-desk/main/gm-desk-1.10.0.zip"
+  "download": "https://raw.githubusercontent.com/timberpruett/gm-desk/main/gm-desk-1.11.0.zip"
 }
